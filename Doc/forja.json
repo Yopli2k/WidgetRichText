@@ -7,7 +7,13 @@
             "ordernum": 100,
             "keywords": "richtext, widget, editor de texto, FacturaScripts",
             "visibility": true,
-            "idpublication": 1878
+            "idpublication": 1878,
+            "assets": {
+                "Assets/widget-richtext/01-editor-con-barra-de-herramientas.png": {
+                    "url": "/MyFiles/2026/12/9553_forja_9wzf5qpkro_01_editor_con_barra_de_herramientas.png?myft=061cbd06228a1cbb8cb6d4ac48487ace69b5c583a06db70c6a1884d0a1d90949",
+                    "sha256": "f3f5b539a6acb983255cc5d46cd401d85c4b566b34975c21578df6560d26fae6"
+                }
+            }
         },
         "alto-del-editor.md": {
             "title": "Alto del editor",

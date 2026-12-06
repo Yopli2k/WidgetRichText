@@ -8,7 +8,7 @@ El editor mide **250 píxeles** si no se dice otra cosa. Para cambiarlo hay dos 
 <widget type="richtext" fieldname="body" rows="12" />
 ```
 
-Cada línea cuenta como 24 píxeles y se suman 120 más para el hueco del menú y la barra de herramientas, así que un `rows="12"` da 408 píxeles. Es una aproximación deliberada: sirve para pedir "un editor de unas doce líneas" sin pelearse con números exactos.
+Cada línea cuenta como 24 píxeles y se suman 80 más para el hueco de la barra de herramientas y la barra de estado, así que un `rows="12"` da 368 píxeles. Es una aproximación deliberada: sirve para pedir "un editor de unas doce líneas" sin pelearse con números exactos.
 
 ## height, el control fino
 
