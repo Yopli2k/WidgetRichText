@@ -2,6 +2,23 @@
 
 Todos los cambios notables en este proyecto se documentarán en este archivo.
 
+## [2.04] - 2026-12-06
+
+### Nuevas funcionalidades y mejoras
+- Actualizada la librería TinyMCE a la versión 8.11.
+- Actualizados los paquetes de idioma del editor para la versión 8. Se reconocen los nuevos nombres con guion (`pt-BR`, `fr-FR`...) además de los anteriores.
+- Añadido el chino simplificado a los idiomas del editor. El turco deja de incluirse y quien use FacturaScripts en turco verá el editor en inglés.
+- El editor guarda los acentos, la ñ y el resto de caracteres especiales tal cual, en lugar de convertirlos en entidades HTML (`&aacute;`, `&ntilde;`...). El contenido ocupa menos y se lee directamente en la base de datos.
+- Los listados muestran el contenido como texto sin formato, recortado y con el texto completo al pasar el ratón, igual que un campo de texto largo, en lugar de un icono.
+- El editor ya no admite imágenes pegadas ni arrastradas, que se guardaban dentro del propio campo y podían ocupar varios megas por registro.
+- El editor usa siempre el aspecto claro, a juego con FacturaScripts, aunque el sistema operativo esté en modo oscuro.
+- Editor simplificado para notas y explicaciones: sin barra de menús, sin cambio de tipo ni tamaño de letra y con una sola barra de herramientas con negrita, cursiva, subrayado, tachado, colores, títulos, alineación, listas, sangrías, enlaces, tablas, caracteres especiales, emoticonos, limpiar formato y pantalla completa.
+
+### Corrección de errores
+- Los campos de texto enriquecido declarados como solo lectura en el XMLView se podían editar igualmente. Ahora el editor respeta el `readonly` del campo.
+- Al exportar un listado a CSV, Excel o PDF, los campos de texto enriquecido salían como código HTML de un icono. Ahora se exporta su texto sin formato.
+
+
 ## [2.03] - 2026-09-15
 
 ### Nuevas funcionalidades y mejoras

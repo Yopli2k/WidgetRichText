@@ -2,6 +2,23 @@
 
 All significant changes to this project will be documented in this file.
 
+## [2.04] - 2026-12-06
+
+### New Features and Improvements
+- Updated the TinyMCE library to version 8.11.
+- Updated the editor language packs for version 8. The new hyphenated names (`pt-BR`, `fr-FR`...) are recognized as well as the previous ones.
+- Added Simplified Chinese to the editor languages. Turkish is no longer included, so users running FacturaScripts in Turkish will see the editor in English.
+- The editor saves accented letters, ñ and other special characters as they are, instead of turning them into HTML entities (`&aacute;`, `&ntilde;`...). The content takes less space and reads directly in the database.
+- Lists show the content as plain text, trimmed and with the full text on hover, like a long text field, instead of an icon.
+- The editor no longer accepts pasted or dropped images, which were stored inside the field itself and could take several megabytes per record.
+- The editor always uses the light look, matching FacturaScripts, even when the operating system is in dark mode.
+- Simplified editor for notes and explanations: no menu bar, no font family or size changes, and a single toolbar with bold, italic, underline, strikethrough, colors, headings, alignment, lists, indents, links, tables, special characters, emoticons, clear formatting and full screen.
+
+### Bug Fixes
+- Rich text fields declared as read only in the XMLView could still be edited. The editor now honors the field's `readonly`.
+- When exporting a list to CSV, Excel or PDF, rich text fields came out as the HTML code of an icon. Their plain text is exported now.
+
+
 ## [2.03] - 2026-09-15
 
 ### New Features and Improvements

@@ -38,21 +38,31 @@ function widgetRichTextHeight(element) {
 
 /**
  * Main process.
- *  - init tinymce editor, one by one, so each one gets its own height.
+ *  - init tinymce editor, one by one, so each one gets its own height
+ *    and follows the readonly state of its own textarea.
+ *  - a reduced editor for notes and explanations, not a word processor:
+ *    no menu bar, no font family or size, and only the plugins it needs.
+ *  - always the light skin, as FacturaScripts has no dark theme.
+ *  - no base64 images: pasting or dropping image files is blocked
+ *    and the quick insert toolbar (quick image) is disabled.
  */
 window.addEventListener('load', function () {
-    const useDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
     document.querySelectorAll('.widget-tinymce').forEach(function (element) {
         const options = {
             target: element,
-            plugins: 'preview importcss searchreplace autolink save code visualblocks visualchars fullscreen image link media codesample table charmap pagebreak nonbreaking anchor insertdatetime advlist lists wordcount quickbars emoticons',
+            plugins: 'autolink charmap emoticons fullscreen link lists quickbars table',
             license_key: 'gpl',
+            entity_encoding: 'raw',
             promotion: false,
+            paste_data_images: false,
+            quickbars_insert_toolbar: false,
+            quickbars_selection_toolbar: 'bold italic | quicklink h2 h3',
+            readonly: element.readOnly,
             height: widgetRichTextHeight(element),
-            skin: useDarkMode ? 'oxide-dark' : 'oxide',
-            menubar: 'file edit view insert format tools table',
-            toolbar: "fullscreen preview | undo redo | blocks fontfamily fontsize | bold italic underline strikethrough | forecolor backcolor removeformat | align numlist bullist | link image | table media | lineheight outdent indent | charmap emoticons | code | pagebreak anchor"
+            skin: 'oxide',
+            menubar: false,
+            block_formats: 'Paragraph=p; Heading 1=h1; Heading 2=h2; Heading 3=h3',
+            toolbar: 'undo redo | blocks | bold italic underline strikethrough | forecolor backcolor | align | bullist numlist outdent indent | link table charmap emoticons | removeformat | fullscreen'
         };
 
         // php solo emite el idioma cuando hay pack para el usuario, si no el editor usa su inglés interno

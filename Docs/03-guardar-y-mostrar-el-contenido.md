@@ -43,10 +43,10 @@ $html .= '<td class="description">' . Tools::fixHtml($visit->name) . '</td>';
 
 Como esto vuelca en la página HTML escrito por el usuario, aplícalo solo a contenido introducido por usuarios en los que confías. Es el mismo criterio que con cualquier campo que se pinte con `|raw`.
 
-En los listados no hace falta hacer nada: el widget muestra un icono en la celda en lugar del contenido, precisamente para no volcar HTML dentro de una tabla.
+En los listados y en las exportaciones (CSV, Excel, PDF) no hace falta hacer nada: el widget muestra el contenido como texto sin formato, sin etiquetas y con los saltos de párrafo convertidos en espacios. En la celda del listado se recorta a 60 caracteres y el texto completo aparece al pasar el ratón, igual que en el widget `textarea` del núcleo.
 
 ## El contenido crece, y las imágenes mucho
 
 Un texto con formato ocupa bastante más que el texto pelado, de ahí que el campo de la tabla tenga que ser `text` y no un `varchar`.
 
-Con las imágenes hay que ir con cuidado. El plugin no configura ningún destino de subida, y TinyMCE viene de fábrica aceptando imágenes pegadas, así que **lo que se pega o se arrastra al editor acaba incrustado en el propio campo** codificado en base64, en lugar de guardarse como archivo. Una captura de pantalla puede convertir una fila de unos pocos kilobytes en una de varios megabytes, y eso se paga en cada consulta que lea ese campo. Si el caso de uso va a llevar imágenes de forma habitual, lo razonable es guardarlas aparte, con los archivos adjuntos de FacturaScripts, e insertarlas en el editor por su URL.
+Por eso el editor **no admite imágenes pegadas ni arrastradas**. El plugin no tiene ningún destino de subida, y TinyMCE las incrustaría en el propio campo codificadas en base64: una captura de pantalla convertiría una fila de unos pocos kilobytes en una de varios megabytes, y eso se paga en cada consulta que lea ese campo. Al pegar, las imágenes se descartan y se conserva el texto que las acompañe. Si el caso de uso necesita imágenes, guárdalas aparte con los archivos adjuntos de FacturaScripts. El contenido guardado antes de la versión 2.04 conserva las imágenes que ya tuviera.

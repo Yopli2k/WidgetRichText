@@ -105,18 +105,30 @@ class WidgetRichtext extends WidgetTextarea
     }
 
     /**
-     * Return the HTML code for the textual representation.
+     * Return the content as plain text, without format, for the lists and the exports.
+     * The stored value is escaped HTML: it is decoded, the tags are removed leaving
+     * a space where a block or line ends, and the result is escaped again as WidgetText does.
      *
      * @return string
      */
     protected function show(): string
     {
-        return is_null($this->value) ? '-' : '<i class="fa-regular fa-rectangle-list"></i>';
+        if (is_null($this->value)) {
+            return '-';
+        }
+
+        $html = html_entity_decode((string)$this->value, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        $html = preg_replace('#<br\s*/?>|</(p|div|li|h[1-6]|blockquote|td|th|tr)>#i', ' ', $html);
+        $text = html_entity_decode(strip_tags($html), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        $text = trim(preg_replace('/\s+/u', ' ', $text));
+
+        return Tools::noHtml($text);
     }
 
     /**
      * Return the language pack code for the user language, empty when there is none.
-     * The full code is tried first, then the short one, so es.js serves every es_XX.
+     * The full code is tried first, as is and with a hyphen (the TinyMCE 8 naming),
+     * then the short one, so es.js serves every es_XX.
      *
      * @return string
      */
@@ -129,7 +141,7 @@ class WidgetRichtext extends WidgetTextarea
             $lang = 'es_ES';
         }
 
-        foreach ([$lang, substr($lang, 0, 2)] as $code) {
+        foreach ([$lang, str_replace('_', '-', $lang), substr($lang, 0, 2)] as $code) {
             if (file_exists(Tools::folder('Plugins', 'WidgetRichText', 'Langs', $code . '.js'))) {
                 return $code;
             }
