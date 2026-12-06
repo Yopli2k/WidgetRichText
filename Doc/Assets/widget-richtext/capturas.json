@@ -48,48 +48,6 @@
    ],
    "clip": ".modal.show .modal-content",
    "margin": 8
-  },
-  {
-   "name": "02-barra-rapida-al-seleccionar",
-   "url": "ListEngagementTemplate",
-   "steps": [
-    {
-     "eval": "location.href=document.querySelector('tr[data-href]').dataset.href"
-    },
-    {
-     "wait": 1500
-    },
-    {
-     "click": "text=Secciones"
-    },
-    {
-     "wait": 600
-    },
-    {
-     "click": ".lawfirm-section[data-title^=\"EXPONEN\"] >> text=Editar"
-    },
-    {
-     "wait_for": ".modal.show .tox-toolbar-overlord"
-    },
-    {
-     "wait": 1500
-    },
-    {
-     "eval": "var ed=tinymce.get(document.querySelector('.modal.show textarea[name=body]').id);var p=ed.getBody().querySelectorAll('p')[1];var r=ed.dom.createRng();r.setStart(p.lastChild,5);r.setEnd(p.lastChild,50);ed.selection.setRng(r);ed.focus();ed.nodeChanged();ed.getBody().dispatchEvent(new MouseEvent('mouseup',{bubbles:true}));ed.fire('SelectionChange');0;"
-    },
-    {
-     "wait": 1500
-    }
-   ],
-   "highlight": [
-    {
-     "target": ".tox-pop, .tox-tinymce-aux .tox-toolbar",
-     "arrow": "left",
-     "note": "Barra rápida"
-    }
-   ],
-   "clip": ".modal.show .modal-content",
-   "margin": 8
   }
  ]
 }

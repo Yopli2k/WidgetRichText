@@ -20,9 +20,9 @@ Ejemplo en XML:
 
 ## 🖼️ Ejemplo de visualización
 
-A continuación, un ejemplo de cómo se visualizará el widget:
+A continuación, un ejemplo de cómo se visualizará el widget: la barra de herramientas (1) y el área de edición con el texto con formato (2).
 
-![Ejemplo de Widget RichText](https://i.ibb.co/5TfccrV/Widget-Rich-Text-example1.png)
+![Editor de texto enriquecido con la barra de herramientas marcada con el 1 y el área de edición marcada con el 2](../Assets/widget-richtext/01-editor-con-barra-de-herramientas.png)
 
 ## 📌 Ejemplos adicionales
 
