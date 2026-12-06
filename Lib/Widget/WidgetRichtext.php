@@ -24,7 +24,8 @@ use FacturaScripts\Dinamic\Lib\AssetManager;
 use FacturaScripts\Dinamic\Lib\Widget\WidgetTextarea;
 
 /**
- * Add a TinyMCE editor to the textarea.
+ * Rich text widget for the XMLView (type="richtext"): a textarea with a TinyMCE editor.
+ * The class name comes from 'Widget' . ucfirst($type) on the core, hence the lowercase t.
  *
  * @author Jose Antonio Cuello Principal <yopli2000@gmail.com>
  */
@@ -45,7 +46,9 @@ class WidgetRichtext extends WidgetTextarea
     protected $rowsDefined;
 
     /**
-     * @param array $data
+     * Load the height and remember if rows was set on the XMLView.
+     *
+     * @param array $data column widget attributes from the XMLView
      */
     public function __construct($data)
     {
@@ -69,8 +72,8 @@ class WidgetRichtext extends WidgetTextarea
     /**
      * Return the HTML code for the input form.
      *
-     * @param string $type
-     * @param string $extraClass
+     * @param string $type input type, unused by the textarea
+     * @param string $extraClass CSS class that marks the element for the JavaScript
      * @return string
      */
     protected function inputHtml($type = 'text', $extraClass = 'widget-tinymce'): string
@@ -153,8 +156,8 @@ class WidgetRichtext extends WidgetTextarea
     /**
      * Discard anything that can not be a CSS measure, as it ends up on a style.
      *
-     * @param string $height
-     * @return string
+     * @param string $height height attribute from the XMLView
+     * @return string the same height, or empty if it is not valid
      */
     private function fixHeight(string $height): string
     {

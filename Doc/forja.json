@@ -1,0 +1,79 @@
+{
+    "User": {
+        "widget-richtext.md": {
+            "title": "Presentación de Widget RichText",
+            "title_short": "Widget RichText",
+            "permalink": "widget-richtext",
+            "ordernum": 100,
+            "keywords": "richtext, widget, editor de texto, FacturaScripts",
+            "visibility": true,
+            "idpublication": 1878
+        },
+        "alto-del-editor.md": {
+            "title": "Alto del editor",
+            "title_short": "Alto del editor",
+            "permalink": "alto-del-editor",
+            "ordernum": 150,
+            "visibility": true,
+            "idpublication": 3958
+        },
+        "guardar-y-mostrar-el-contenido.md": {
+            "title": "Guardar y mostrar el contenido",
+            "title_short": "Guardar y mostrar el contenido",
+            "permalink": "guardar-y-mostrar-el-contenido",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 3959
+        },
+        "idiomas-del-editor.md": {
+            "title": "Idiomas del editor",
+            "title_short": "Idiomas del editor",
+            "permalink": "idiomas-del-editor",
+            "ordernum": 250,
+            "visibility": true,
+            "idpublication": 3961
+        },
+        "arquitectura-tecnico.md": {
+            "title": "Arquitectura (Técnico)",
+            "title_short": "Arquitectura (Técnico)",
+            "permalink": "arquitectura-tecnico",
+            "ordernum": 500,
+            "visibility": true,
+            "idpublication": 3960
+        }
+    },
+    "Dev": {
+        "widget-richtext-alto-del-editor.md": {
+            "title": "Alto de la zona de edición",
+            "title_short": "Alto de la zona de edición",
+            "permalink": "widget-richtext-alto-del-editor",
+            "ordernum": 100,
+            "visibility": true,
+            "idpublication": 4683
+        },
+        "guardar-el-contenido-con-formato.md": {
+            "title": "Guardar el contenido con formato",
+            "title_short": "Guardar el contenido con formato",
+            "permalink": "guardar-el-contenido-con-formato",
+            "ordernum": 200,
+            "visibility": true,
+            "idpublication": 4684
+        },
+        "gestion-de-los-idiomas.md": {
+            "title": "Gestión de los Idiomas",
+            "title_short": "Gestión de los Idiomas",
+            "permalink": "gestion-de-los-idiomas",
+            "ordernum": 300,
+            "visibility": true,
+            "idpublication": 4685
+        },
+        "arquitectura-del-widget.md": {
+            "title": "Arquitectura del widget",
+            "title_short": "Arquitectura del widget",
+            "permalink": "arquitectura-del-widget",
+            "ordernum": 400,
+            "visibility": true,
+            "idpublication": 4686
+        }
+    }
+}

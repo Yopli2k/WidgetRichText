@@ -12,7 +12,7 @@ Todos los cambios notables en este proyecto se documentarán en este archivo.
 - Los listados muestran el contenido como texto sin formato, recortado y con el texto completo al pasar el ratón, igual que un campo de texto largo, en lugar de un icono.
 - El editor ya no admite imágenes pegadas ni arrastradas, que se guardaban dentro del propio campo y podían ocupar varios megas por registro.
 - El editor usa siempre el aspecto claro, a juego con FacturaScripts, aunque el sistema operativo esté en modo oscuro.
-- Editor simplificado para notas y explicaciones: sin barra de menús, sin cambio de tipo ni tamaño de letra y con una sola barra de herramientas con negrita, cursiva, subrayado, tachado, colores, títulos, alineación, listas, sangrías, enlaces, tablas, caracteres especiales, emoticonos, limpiar formato y pantalla completa.
+- Editor simplificado para notas y explicaciones: sin barra de menús, sin cambio de tipo ni tamaño de letra y con una sola barra de herramientas con negrita, cursiva, subrayado, tachado, colores, títulos, alineación, listas, sangrías, enlaces, tablas, caracteres especiales, emoticonos, limpiar formato y pantalla completa. Al no haber barra de menús, el alto que da `rows` se reduce en 40 píxeles y el espacio para el texto queda como antes.
 
 ### Corrección de errores
 - Los campos de texto enriquecido declarados como solo lectura en el XMLView se podían editar igualmente. Ahora el editor respeta el `readonly` del campo.

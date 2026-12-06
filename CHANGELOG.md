@@ -12,7 +12,7 @@ All significant changes to this project will be documented in this file.
 - Lists show the content as plain text, trimmed and with the full text on hover, like a long text field, instead of an icon.
 - The editor no longer accepts pasted or dropped images, which were stored inside the field itself and could take several megabytes per record.
 - The editor always uses the light look, matching FacturaScripts, even when the operating system is in dark mode.
-- Simplified editor for notes and explanations: no menu bar, no font family or size changes, and a single toolbar with bold, italic, underline, strikethrough, colors, headings, alignment, lists, indents, links, tables, special characters, emoticons, clear formatting and full screen.
+- Simplified editor for notes and explanations: no menu bar, no font family or size changes, and a single toolbar with bold, italic, underline, strikethrough, colors, headings, alignment, lists, indents, links, tables, special characters, emoticons, clear formatting and full screen. With no menu bar, the height given by `rows` is 40 pixels smaller and the room for the text stays as before.
 
 ### Bug Fixes
 - Rich text fields declared as read only in the XMLView could still be edited. The editor now honors the field's `readonly`.

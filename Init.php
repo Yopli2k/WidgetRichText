@@ -1,8 +1,8 @@
 <?php
 /**
  * This file is part of WidgetRichText plugin for FacturaScripts.
- * FacturaScripts Copyright (C) 2015-2025 Carlos Garcia Gomez <carlos@facturascripts.com>
- * WidgetRichText Copyright (C) 2024-2024 Jose Antonio Cuello Principal <yopli2000@gmail.com>
+ * FacturaScripts Copyright (C) 2015-2026 Carlos Garcia Gomez <carlos@facturascripts.com>
+ * WidgetRichText Copyright (C) 2024-2026 Jose Antonio Cuello Principal <yopli2000@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Lesser General Public License as
@@ -22,7 +22,8 @@ namespace FacturaScripts\Plugins\WidgetRichText;
 use FacturaScripts\Core\Template\InitClass;
 
 /**
- * Description of Init
+ * Plugin initialization. Nothing to register: the core finds the widget
+ * through Dinamic from the type="richtext" of the XMLView.
  *
  * @author Jose Antonio Cuello Principal <yopli2000@gmail.com>
  */

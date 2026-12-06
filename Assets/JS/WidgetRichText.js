@@ -32,8 +32,8 @@ function widgetRichTextHeight(element) {
 
     const rows = parseInt(element.dataset.rows, 10);
 
-    // ~24 px per line plus the room taken by the menu and the toolbar
-    return rows > 0 ? (rows * 24) + 120 : 250;
+    // ~24 px per line plus the room taken by the toolbar and the status bar
+    return rows > 0 ? (rows * 24) + 80 : 250;
 }
 
 /**

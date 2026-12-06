@@ -1,5 +1,3 @@
-# Alto del editor
-
 El editor mide **250 píxeles** si no se dice otra cosa. Para cambiarlo hay dos atributos, y se declara uno u otro según lo que necesites.
 
 ## rows, la medida cómoda
