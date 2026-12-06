@@ -2,11 +2,11 @@
 
 El plugin **Widget RichText** permite definir columnas utilizando un nuevo tipo de widget llamado **richtext**. Con él, podrás introducir y formatear texto en la columna con las siguientes características:
 
-- **Formato de texto**: Aplica negritas, cursivas, diferentes tipos y tamaños de fuente, y colores.
-- **Formato de párrafo**: Ofrece opciones de alineación (izquierda, centrado o derecha), cabeceras y listas (numeradas o con viñetas).
-- **Herramientas avanzadas**: Permite definir referencias, añadir enlaces y citar texto.
+- **Formato de texto**: Aplica negrita, cursiva, subrayado, tachado y colores de texto y de fondo.
+- **Formato de párrafo**: Ofrece alineación (izquierda, centrado, derecha o justificado), tres niveles de título, sangrías y listas numeradas o con viñetas.
+- **Elementos**: Permite añadir enlaces, tablas sencillas, caracteres especiales y emoticonos.
 
-En resumen, este widget transforma el área de edición en un pequeño editor de texto avanzado.
+En resumen, este widget transforma el área de edición en un editor sencillo para hacer más vistosas las notas y explicaciones. No pretende ser un procesador de textos: no cambia el tipo ni el tamaño de letra, no tiene barra de menús y no admite imágenes pegadas o arrastradas.
 
 ## ⚙️ Cómo definir la columna
 
